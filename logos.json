@@ -7514,7 +7514,7 @@
   {
     "name": "Pro-Fun Media.png",
     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Pro-Fun Media.png",
-    "date_added": "2026-03-12",
+    "date_added": "2026-12-21",
     "tmdb_production_company_id": 75050
   },
   {
@@ -49964,5 +49964,65 @@
     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/S4_C.png",
     "date_added": "2026-12-15",
     "tmdb_production_company_id": 307842
+  },
+  {
+    "name": "ATKO Films.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/ATKO Films.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 45234
+  },
+  {
+    "name": "Altered Innocence.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Altered Innocence.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 184039
+  },
+  {
+    "name": "Icelandic Film Centre.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Icelandic Film Centre.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 38468
+  },
+  {
+    "name": "Les Films Pelleas.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Les Films Pelleas.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 12389
+  },
+  {
+    "name": "Les Films Pelléas.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Les Films Pelléas.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 12389
+  },
+  {
+    "name": "Londra Films.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Londra Films.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 11412
+  },
+  {
+    "name": "Malibu Bro Productions.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Malibu Bro Productions.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": null
+  },
+  {
+    "name": "Mattel Studios.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Mattel Studios.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 302609
+  },
+  {
+    "name": "Movistar Plus.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Movistar Plus.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 67412
+  },
+  {
+    "name": "Ruckus Films.png",
+    "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/logos/Ruckus Films.png",
+    "date_added": "2026-12-21",
+    "tmdb_production_company_id": 36108
   }
 ]
