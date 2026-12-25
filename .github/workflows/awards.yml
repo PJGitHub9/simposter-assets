@@ -11,6 +11,7 @@ on:
     - cron: "17 7 * * *"  # Every day at 07:17 UTC
   workflow_dispatch:      # Run it now from the Actions tab
   push:
+    branches: [main]
     paths:
       - "awards/*.json"
       - "scripts/build_awards.py"
@@ -29,7 +30,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Ask Wikidata
+      - name: Install the HTML reader for Wikipedia pages
+        run: python3 -m pip install --quiet beautifulsoup4
+
+      - name: Ask Wikidata and Wikipedia
         run: python3 scripts/build_awards.py
 
       - name: Commit changed files

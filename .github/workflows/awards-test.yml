@@ -1,0 +1,29 @@
+name: Awards test (scratch)
+on:
+  push:
+    branches: [claude/awards-wikipedia]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m pip install --quiet beautifulsoup4
+      - run: python3 scripts/build_awards.py golden_globes emmys
+      - name: Check titles
+        run: |
+          python3 - <<'PY'
+          import json
+          for aid, keys in (("golden_globes", [("m","1054867"),("m","1064213"),("t","95396"),("t","250307")]), ("emmys", [("t","95396"),("t","250307"),("t","126308"),("t","136315")])):
+              d = json.load(open(f"awards/data/{aid}.json"))
+              print(aid, len(d["nominations"]), "statements", len(d["titles"]), "titles", len(d["ceremonies"]), "ceremonies")
+              print("  ceremonies:", sorted(d["ceremonies"].values(), key=lambda c: c[1])[-3:])
+              for kind, tid in keys:
+                  items = [q for q, t in d["titles"].items() if t[0 if kind == "m" else 1] == tid]
+                  for q in items:
+                      rows = [n for n in d["nominations"] if n[0] == q]
+                      latest = max((d["ceremonies"][n[3]][1] for n in rows), default=None)
+                      cur = [n for n in rows if d["ceremonies"][n[3]][1] == latest]
+                      print(f"  {kind}{tid} {q} latest {latest}: {len(cur)} rows, {sum(n[4] for n in cur)} won")
+                      for n in cur:
+                          print("     ", d["categories"].get(n[2], n[2]), n[1], "WON" if n[4] else "")
+          PY
