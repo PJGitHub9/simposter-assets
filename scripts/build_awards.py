@@ -206,6 +206,13 @@ def parse_ceremony(html):
     other nominees are listed under it."""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
+    # Wikipedia links a work only the first time; later mentions are plain
+    # italics. Their text is matched to a work linked elsewhere on the page.
+    by_text = {}
+    for a in soup.select("i a"):
+        t = _link_title(a)
+        if t:
+            by_text.setdefault(a.get_text(" ", strip=True), t)
     out = []
     for td in soup.select("table.wikitable td"):
         head = td.find(["div", "p"], recursive=False) or td.find("b")
@@ -220,8 +227,12 @@ def parse_ceremony(html):
             own = BeautifulSoup(str(li), "html.parser").li
             for sub in own.find_all("ul"):
                 sub.decompose()
-            works = [_link_title(x) for x in own.select("i a")]
-            works = [w for w in works if w]
+            works = []
+            for it in own.find_all("i"):
+                a = it.find("a")
+                w = _link_title(a) if a else by_text.get(it.get_text(" ", strip=True))
+                if w:
+                    works.append(w)
             if not works:
                 continue
             people = [_link_title(x) for x in own.find_all("a") if not x.find_parent("i")]
@@ -291,7 +302,12 @@ def from_wikipedia(aset, body, since):
         if not new:
             continue
         body["ceremonies"][cer] = [ceremony_title, day]
-        kept = [x for x in body["nominations"] if x[3] != cer]
+        # Wikidata's statements for this ceremony number (also its own items
+        # for the same ceremony, like the Creative Arts Emmys) give way.
+        same = {q for q, c in body["ceremonies"].items() if q == cer or ceremony_number(c[0]) == n}
+        kept = [x for x in body["nominations"] if x[3] not in same]
+        for q in same - {cer}:
+            body["ceremonies"].pop(q, None)
         body["nominations"] = [list(x) for x in sorted({tuple(x) for x in kept} | new)]
         wins = sum(1 for x in new if x[4])
         print(f"  {ceremony_title} ({day}): {len(new)} nominations, {wins} won, from Wikipedia", flush=True)
