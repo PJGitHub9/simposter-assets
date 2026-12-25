@@ -3,6 +3,7 @@
   "overlays": [
     {
       "id": "starter-maintainerr-leaving-soon",
+      "group": "third_party",
       "preview": "previews/overlays/starter-maintainerr-leaving-soon.jpg",
       "name": "Maintainerr - Leaving Soon",
       "description": "A red border and \"Leaving <day>\" text on titles a Maintainerr collection will remove. To be used with a Maintainerr instance (Settings → Ratings & Lists).",

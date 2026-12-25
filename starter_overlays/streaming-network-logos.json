@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-streaming-network-logos",
+   "group": "network",
+   "preview": "previews/overlays/starter-streaming-network-logos.jpg",
+   "name": "Streaming & network logos",
+   "description": "Where the title streams and, for shows, its TV network, as two logos side by side at the bottom center (streaming on the left, network on the right). A Netflix original shows its logo once; a title with neither shows nothing.",
+   "notes": "Simposter's own design. The streaming service is TMDb's first subscription service in the layer's country (US to start; change Streaming country in the layer's Look), the network is TMDb's first network for a show. Logos come from simposter-assets' logos folder.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.8",
+   "elements": [
+    {
+     "type": "custom_image",
+     "placement": "kometa",
+     "name": "Streaming & network",
+     "image_source": "streaming_network_logos",
+     "streaming_region": "US",
+     "logo_width": 200,
+     "logo_height": 62,
+     "logo_gap": 56,
+     "logo_shadow": true,
+     "scale": 1,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 34
+    }
+   ],
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US"
+  }
+ ]
+}

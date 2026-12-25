@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-library-flags",
+   "group": "informative",
    "preview": "previews/overlays/starter-library-flags.jpg",
    "name": "Library flags",
    "description": "Small flags on the left edge: NEW for the first two weeks in your library, STAY FOR THE CREDITS when there's a scene during or after them, and LEAVING with Maintainerr's date. They stack without gaps.",

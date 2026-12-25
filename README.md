@@ -41,6 +41,10 @@ Simposter's own starters (`critic-stamp.json`, `spec-strip.json`, `award-banner.
 
 The three **Awards season** starters (`awards-season-oscars.json`, `awards-season-golden-globes.json`, `awards-season-emmys.json`) need Simposter v2.1.1. They show "Up for N" in the 60 days before a ceremony, then how many the title won (gold) and didn't win (silver). Their wreath icons are Simposter's own, in `starter_overlays/images/awards/`.
 
+`streaming-network-logos.json` (Simposter v2.1.1-beta.8 or newer) shows where the title streams and its TV network as two logos side by side at the bottom center, from this repo's `logos/` folder.
+
+Each starter names its group in the Starter overlays window with `"group"`: `ratings`, `informative`, `awards`, `network` (networks and streaming), `spoilers` or `third_party` (needs another app, like Maintainerr).
+
 ## Awards data
 
 `awards/` holds what Simposter's awards season overlays need from Wikidata.

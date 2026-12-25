@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-info-pills",
+   "group": "ratings",
    "preview": "previews/overlays/starter-info-pills.jpg",
    "name": "Ratings & info pills",
    "description": "Rating pills (IMDb, TMDb, Rotten Tomatoes critics and audience) in the top-left corner and info pills (awards, runtime, aspect ratio, subtitles, post-credits scene) in the top-right, clear of the logo. A pill only shows when its value is known.",

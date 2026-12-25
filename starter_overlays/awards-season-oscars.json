@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-awards-season-oscars",
+   "group": "awards",
    "preview": "previews/overlays/starter-awards-season-oscars.jpg",
    "name": "Awards season - Oscars",
    "description": "Bottom left, for movies: 'Up for 13' with a gold wreath in the 60 days before the Oscars, then a gold wreath with the number won and a silver one with the number not won. Add the starter for each award you follow; they line up side by side.",

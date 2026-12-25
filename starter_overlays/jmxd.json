@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-jmxd-media-info",
+   "group": "informative",
    "preview": "previews/overlays/starter-jmxd-media-info.jpg",
    "name": "MediaInfo - jmxd",
    "description": "Resolution, HDR/Dolby Vision, audio codec and edition badges. Needs TRaSH-style file names.",
@@ -2617,6 +2618,7 @@
   },
   {
    "id": "starter-jmxd-audience-rating",
+   "group": "ratings",
    "preview": "previews/overlays/starter-jmxd-audience-rating.jpg",
    "name": "Audience Rating - jmxd",
    "description": "Audience rating badge (green/yellow/red by score). Uses your media server's audience rating, or MDBList (Settings → Ratings & Lists).",

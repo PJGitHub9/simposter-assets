@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-spec-strip",
+   "group": "informative",
    "preview": "previews/overlays/starter-spec-strip.jpg",
    "name": "Spec strip",
    "description": "A slim black strip along the bottom edge with a gold rule: resolution, audio format, channels, runtime and aspect ratio, each in its own slot.",

@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-award-banner",
+   "group": "awards",
    "preview": "previews/overlays/starter-award-banner.jpg",
    "name": "Award banner",
    "description": "A gold banner that hangs from the top edge for award winners and nominees (\"Oscar winner\", \"3 Oscars\", \"Emmy nominee\"). Nothing shows for titles without awards.",

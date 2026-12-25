@@ -3,6 +3,7 @@
  "overlays": [
   {
    "id": "starter-awards-season-golden-globes",
+   "group": "awards",
    "preview": "previews/overlays/starter-awards-season-golden-globes.jpg",
    "name": "Awards season - Golden Globes",
    "description": "Bottom left, for movies and shows: 'Up for 13' with a gold wreath in the 60 days before the Golden Globes, then a gold wreath with the number won and a silver one with the number not won. Add the starter for each award you follow; they line up side by side.",
