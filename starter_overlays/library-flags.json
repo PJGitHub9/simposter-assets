@@ -1,0 +1,166 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-library-flags",
+   "preview": "previews/overlays/starter-library-flags.jpg",
+   "name": "Library flags",
+   "description": "Small flags on the left edge: NEW for the first two weeks in your library, STAY FOR THE CREDITS when there's a scene during or after them, and LEAVING with Maintainerr's date. They stack without gaps.",
+   "notes": "Simposter's own design, made only of text layers (no images). NEW uses the date the title was added; STAY FOR THE CREDITS needs a post-credits value; LEAVING needs a Maintainerr instance (Settings > Ratings & Lists). Delete the flags you don't want; the others move up.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.0-beta.7",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "New",
+     "text": "NEW",
+     "font_size": 28,
+     "font_color": "#FFFFFF",
+     "back_color": "#1FA38AF2",
+     "back_padding": 20,
+     "back_height": 54,
+     "back_radius": 4,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 44
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 110
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 176
+      }
+     ],
+     "weight": 30,
+     "conditions": [
+      {
+       "field": "days_since_added",
+       "op": "lte",
+       "value": 14
+      }
+     ],
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 44
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Post-credits",
+     "text": "STAY FOR THE CREDITS",
+     "font_size": 28,
+     "font_color": "#F6D36B",
+     "back_color": "#2C2C34F2",
+     "back_padding": 20,
+     "back_height": 54,
+     "back_radius": 4,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 44
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 110
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 176
+      }
+     ],
+     "weight": 20,
+     "conditions": [
+      {
+       "field": "post_credits",
+       "op": "in",
+       "value": [
+        "during",
+        "after",
+        "both"
+       ]
+      }
+     ],
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 44
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Leaving",
+     "text": "LEAVING {leaving}",
+     "font_size": 28,
+     "font_color": "#FFFFFF",
+     "back_color": "#C8341FF2",
+     "back_padding": 20,
+     "back_height": 54,
+     "back_radius": 4,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 44
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 110
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 0,
+       "vertical_offset": 176
+      }
+     ],
+     "weight": 10,
+     "conditions": [
+      {
+       "field": "leaving",
+       "op": "exists"
+      }
+     ],
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 44
+    }
+   ],
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US"
+  }
+ ]
+}

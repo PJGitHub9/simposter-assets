@@ -1,4 +1,4 @@
 {
  "version": 1,
- "files": ["jmxd.json", "maintainerr.json"]
+ "files": ["jmxd.json", "maintainerr.json", "award-banner.json", "critic-stamp.json", "info_pills.json", "library-flags.json", "spec-strip.json"]
 }

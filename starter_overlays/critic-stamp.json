@@ -1,0 +1,165 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-critic-stamp",
+   "preview": "previews/overlays/starter-critic-stamp.jpg",
+   "name": "Critic stamp",
+   "description": "A round Rotten Tomatoes stamp in the top-right corner: red when the critics score is fresh, olive when it's rotten, with the audience score in a smaller stamp beside it.",
+   "notes": "Simposter's own design, made only of text layers (no images). Scores come from your media server's Rotten Tomatoes ratings, or MDBList (Settings > Sources). Each stamp only shows when its score is known.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.0-beta.7",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Critics (fresh)",
+     "text": "{rt_critic}%",
+     "back_color": "#C8241BF2",
+     "back_width": 180,
+     "back_height": 180,
+     "back_radius": 90,
+     "font_size": 60,
+     "font_color": "#FFFFFF",
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 28,
+     "vertical_offset": 28,
+     "conditions": [
+      {
+       "field": "rt_critic_state",
+       "op": "eq",
+       "value": "fresh"
+      },
+      {
+       "field": "rt_critic",
+       "op": "exists"
+      }
+     ]
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Critics (rotten)",
+     "text": "{rt_critic}%",
+     "back_color": "#5F7A1EF2",
+     "back_width": 180,
+     "back_height": 180,
+     "back_radius": 90,
+     "font_size": 60,
+     "font_color": "#FFFFFF",
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 28,
+     "vertical_offset": 28,
+     "conditions": [
+      {
+       "field": "rt_critic_state",
+       "op": "eq",
+       "value": "rotten"
+      },
+      {
+       "field": "rt_critic",
+       "op": "exists"
+      }
+     ]
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Critics label",
+     "text": "CRITICS",
+     "font_size": 17,
+     "font_color": "#FFFFFF",
+     "back_color": "#00000000",
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "back_width": 180,
+     "back_height": 26,
+     "horizontal_offset": 28,
+     "vertical_offset": 156,
+     "conditions": [
+      {
+       "field": "rt_critic",
+       "op": "exists"
+      }
+     ]
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audience (upright)",
+     "text": "{rt_audience}%",
+     "back_color": "#E8A317F2",
+     "back_width": 110,
+     "back_height": 110,
+     "back_radius": 55,
+     "font_size": 34,
+     "font_color": "#FFFFFF",
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 176,
+     "vertical_offset": 150,
+     "back_line_width": 4,
+     "back_line_color": "#FFFFFF",
+     "conditions": [
+      {
+       "field": "rt_audience_state",
+       "op": "eq",
+       "value": "upright"
+      },
+      {
+       "field": "rt_audience",
+       "op": "exists"
+      }
+     ]
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audience (spilled)",
+     "text": "{rt_audience}%",
+     "back_color": "#6B6B6BF2",
+     "back_width": 110,
+     "back_height": 110,
+     "back_radius": 55,
+     "font_size": 34,
+     "font_color": "#FFFFFF",
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 176,
+     "vertical_offset": 150,
+     "back_line_width": 4,
+     "back_line_color": "#FFFFFF",
+     "conditions": [
+      {
+       "field": "rt_audience_state",
+       "op": "eq",
+       "value": "spilled"
+      },
+      {
+       "field": "rt_audience",
+       "op": "exists"
+      }
+     ]
+    }
+   ],
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US"
+  }
+ ]
+}

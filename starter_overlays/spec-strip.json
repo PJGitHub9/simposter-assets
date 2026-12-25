@@ -1,0 +1,474 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-spec-strip",
+   "preview": "previews/overlays/starter-spec-strip.jpg",
+   "name": "Spec strip",
+   "description": "A slim black strip along the bottom edge with a gold rule: resolution, audio format, channels, runtime and aspect ratio, each in its own slot.",
+   "notes": "Simposter's own design, made only of text layers (no images). Resolution, audio and channels come from the media file; runtime and aspect ratio from your media server. A slot with no value stays empty. Delete a slot's layers to drop it.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.0-beta.7",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "box_only": true,
+     "back_width": 1000,
+     "back_height": 74,
+     "back_color": "#0A0A0CD9",
+     "horizontal_align": "left",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "name": "Bar"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "box_only": true,
+     "back_width": 1000,
+     "back_height": 3,
+     "back_color": "#E0B84ACC",
+     "horizontal_align": "left",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 74,
+     "name": "Gold line"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Resolution 4K UHD",
+     "text": "4K UHD",
+     "conditions": [
+      {
+       "field": "resolution",
+       "op": "eq",
+       "value": "4k"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#E0B84A",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -384,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Resolution 1080p",
+     "text": "1080p",
+     "conditions": [
+      {
+       "field": "resolution",
+       "op": "eq",
+       "value": "1080p"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#E0B84A",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -384,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Resolution 720p",
+     "text": "720p",
+     "conditions": [
+      {
+       "field": "resolution",
+       "op": "eq",
+       "value": "720p"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#E0B84A",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -384,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Resolution SD",
+     "text": "SD",
+     "conditions": [
+      {
+       "field": "resolution",
+       "op": "eq",
+       "value": "sd"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#E0B84A",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -384,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio TrueHD",
+     "text": "TrueHD",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "truehd"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio DTS-HD MA",
+     "text": "DTS-HD MA",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "dts-hd ma"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio DTS",
+     "text": "DTS",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "dts"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio Dolby Digital+",
+     "text": "Dolby Digital+",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "eac3"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio Dolby Digital",
+     "text": "Dolby Digital",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "ac3"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio AAC",
+     "text": "AAC",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "aac"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio FLAC",
+     "text": "FLAC",
+     "conditions": [
+      {
+       "field": "audio_codec",
+       "op": "eq",
+       "value": "flac"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": -192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Channels 7.1",
+     "text": "7.1",
+     "conditions": [
+      {
+       "field": "audio_channels",
+       "op": "gte",
+       "value": 8
+      },
+      {
+       "field": "audio_channels",
+       "op": "lt",
+       "value": 99
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Channels 5.1",
+     "text": "5.1",
+     "conditions": [
+      {
+       "field": "audio_channels",
+       "op": "gte",
+       "value": 6
+      },
+      {
+       "field": "audio_channels",
+       "op": "lt",
+       "value": 8
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Channels Stereo",
+     "text": "Stereo",
+     "conditions": [
+      {
+       "field": "audio_channels",
+       "op": "gte",
+       "value": 2
+      },
+      {
+       "field": "audio_channels",
+       "op": "lt",
+       "value": 3
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Channels Mono",
+     "text": "Mono",
+     "conditions": [
+      {
+       "field": "audio_channels",
+       "op": "gte",
+       "value": 1
+      },
+      {
+       "field": "audio_channels",
+       "op": "lt",
+       "value": 2
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Runtime",
+     "text": "{runtime_text}",
+     "conditions": [
+      {
+       "field": "runtime",
+       "op": "exists"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 192,
+     "vertical_offset": 0
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Aspect ratio",
+     "text": "{aspect_ratio_text}",
+     "conditions": [
+      {
+       "field": "aspect_ratio",
+       "op": "exists"
+      }
+     ],
+     "font_size": 30,
+     "font_color": "#F4F1EA",
+     "back_color": "#00000000",
+     "back_width": 190,
+     "back_height": 74,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 384,
+     "vertical_offset": 0
+    }
+   ],
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US"
+  }
+ ]
+}

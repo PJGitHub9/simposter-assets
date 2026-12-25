@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-award-banner",
+   "preview": "previews/overlays/starter-award-banner.jpg",
+   "name": "Award banner",
+   "description": "A gold banner that hangs from the top edge for award winners and nominees (\"Oscar winner\", \"3 Oscars\", \"Emmy nominee\"). Nothing shows for titles without awards.",
+   "notes": "Simposter's own design, made only of text layers (no images). Awards come from MDBList, or a free OMDb key (Settings > Sources).",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.0-beta.7",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Banner",
+     "text": "{awards_text}",
+     "font_size": 38,
+     "font_color": "#2A1E05",
+     "back_color": "#D9B44AF5",
+     "back_padding": 34,
+     "back_height": 78,
+     "back_radius": 8,
+     "back_line_width": 3,
+     "back_line_color": "#FFF1C2",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": -8,
+     "conditions": [
+      {
+       "field": "awards_text",
+       "op": "exists"
+      }
+     ]
+    }
+   ],
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US"
+  }
+ ]
+}
