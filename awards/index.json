@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "files": [
+  "oscars.json",
+  "golden_globes.json",
+  "emmys.json"
+ ]
+}

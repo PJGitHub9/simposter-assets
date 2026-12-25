@@ -1,4 +1,15 @@
 {
  "version": 1,
- "files": ["jmxd.json", "maintainerr.json", "award-banner.json", "critic-stamp.json", "info_pills.json", "library-flags.json", "spec-strip.json"]
+ "files": [
+  "jmxd.json",
+  "maintainerr.json",
+  "award-banner.json",
+  "critic-stamp.json",
+  "info_pills.json",
+  "library-flags.json",
+  "spec-strip.json",
+  "awards-season-oscars.json",
+  "awards-season-golden-globes.json",
+  "awards-season-emmys.json"
+ ]
 }

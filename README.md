@@ -38,3 +38,14 @@ To add one: build it in Simposter, copy its layers into a new file here (image l
 Other creators' images and fonts are not stored here and are not covered by this repository's license: they're downloaded from the creator's own repository when a user adds the overlay. Only link to files whose creator shares them publicly, and credit them in `notes` and `credit`. `jmxd.json` uses images and a font from [jmxd/Kometa](https://github.com/jmxd/Kometa), pinned to a commit.
 
 Simposter's own starters (`critic-stamp.json`, `spec-strip.json`, `award-banner.json`, `library-flags.json`, `info_pills.json`) need Simposter v2.1.0. The first four are text layers only, with no images. `info_pills.json` uses Simposter's own icons, kept in `starter_overlays/images/info-pack/`; each image layer has `builtin_image` (the copy shipped inside Simposter) and a `url` to this repo as a fallback. Each starter's picture in the Starter overlays window is `preview`, a 400×600 JPEG in `previews/overlays/`.
+
+The three **Awards season** starters (`awards-season-oscars.json`, `awards-season-golden-globes.json`, `awards-season-emmys.json`) need Simposter v2.1.1. They show "Up for N" in the 60 days before a ceremony, then how many the title won (gold) and didn't win (silver). Their wreath icons are Simposter's own, in `starter_overlays/images/awards/`.
+
+## Awards data
+
+`awards/` holds what Simposter's awards season overlays need from Wikidata.
+
+- `awards/index.json` lists the award sets, and each set (`oscars.json`, `golden_globes.json`, `emmys.json`) names the award's Wikidata item and how many years back to look. Simposter reads these at most every 10 minutes, so an award can be fixed or added here without a release.
+- `awards/data/<id>.json` is the day's nominations and wins for each award, built from Wikidata by `scripts/build_awards.py`. The **Awards data** workflow (`.github/workflows/awards.yml`) runs it every day at 07:17 UTC, when an award set changes, or by hand from the Actions tab. Simposter downloads this file once a day in about a second, instead of running a Wikidata query that can take a minute. It asks Wikidata itself only when the file is missing, names another Wikidata item or is more than 45 days old.
+- A file is only committed when its nominations change, or when it's 30 days old. That keeps the repo active, so GitHub doesn't pause the daily schedule (it pauses scheduled workflows after 60 days with no activity). If the schedule ever stops, Simposter falls back to Wikidata after 45 days, and **Run workflow** in the Actions tab starts it again.
+- The data comes from Wikidata, which is CC0 (public domain).

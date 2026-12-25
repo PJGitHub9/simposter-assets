@@ -1,0 +1,46 @@
+name: Awards data
+
+# Builds awards/data/<id>.json from Wikidata once a day, so Simposter
+# downloads a ready file instead of running a slow Wikidata query itself.
+# A file is only committed when its nominations change, or every 30 days
+# (which also keeps GitHub from pausing this schedule after 60 days of no
+# repo activity).
+
+on:
+  schedule:
+    - cron: "17 7 * * *"  # Every day at 07:17 UTC
+  workflow_dispatch:      # Run it now from the Actions tab
+  push:
+    paths:
+      - "awards/*.json"
+      - "scripts/build_awards.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: awards-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Ask Wikidata
+        run: python3 scripts/build_awards.py
+
+      - name: Commit changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add awards/data
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Awards data: $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
