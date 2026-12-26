@@ -9,7 +9,7 @@ Files that [Simposter](https://github.com/PJGitHub9/Simposter/) downloads while 
 | `presets/` | the default presets imported at first-run setup | [docs/presets.md](docs/presets.md) |
 | `fonts/` | free fonts for poster text, with their licenses | [docs/fonts.md](docs/fonts.md) |
 | `awards/` | Oscars, Golden Globes and Emmys nominations, rebuilt daily | [docs/awards.md](docs/awards.md) |
-| `logos/`, `logos.json` | studio logos for studio badges | [docs/logos.md](docs/logos.md) |
+| `logos/`, `logos.json` | studio, network and streaming logos read by Simposter v2.1.6 and older (v2.1.7 uses TMDb's) | [docs/logos.md](docs/logos.md) |
 | `scripts/` | the checks and jobs behind the workflows | |
 
 ## Share an overlay
