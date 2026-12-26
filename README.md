@@ -39,7 +39,7 @@ Other creators' images and fonts are not stored here and are not covered by this
 
 Simposter's own starters (`critic-stamp.json`, `spec-strip.json`, `award-banner.json`, `library-flags.json`, `info_pills.json`) need Simposter v2.1.0. The first four are text layers only, with no images. `info_pills.json` uses Simposter's own icons, kept in `starter_overlays/images/info-pack/`; each image layer has `builtin_image` (the copy shipped inside Simposter) and a `url` to this repo as a fallback. Each starter's picture in the Starter overlays window is `preview`, a 400×600 JPEG in `previews/overlays/`.
 
-The three **Awards season** starters (`awards-season-oscars.json`, `awards-season-golden-globes.json`, `awards-season-emmys.json`) need Simposter v2.1.1. They show "Up for N" in the 60 days before a ceremony, then how many the title won (gold) and didn't win (silver). Their wreath icons are Simposter's own, in `starter_overlays/images/awards/`.
+The three **Awards season** starters (`awards-season-oscars.json`, `awards-season-golden-globes.json`, `awards-season-emmys.json`) need Simposter v2.1.1. They show "Up for 13 Oscars" in the 60 days before a ceremony, then how many the title won (gold, "6 Oscars") and didn't win (silver, "7 nominated"). Their icons are Simposter's own drawings, a colour and symbol per award (Oscars: a clapperboard on black, Golden Globes: a globe on deep blue, Emmys: a TV on purple), in `starter_overlays/images/awards/`.
 
 `streaming-network-logos.json` (Simposter v2.1.1-beta.8 or newer) shows where the title streams and its TV network as two logos side by side at the bottom center, from this repo's `logos/` folder.
 
