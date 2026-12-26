@@ -1,0 +1,116 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-episode-rating",
+   "group": "ratings",
+   "shape": "card",
+   "preview": "previews/overlays/starter-episode-rating.jpg",
+   "name": "Episode rating",
+   "description": "Title cards: the episode's own score with a star in the top right, green, yellow or red by score.",
+   "notes": "Simposter's own design and star. The score is your media server's IMDb or TMDb rating for the episode, else TMDb's.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.15",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Rating (8 and up)",
+     "text": "{episode_rating#}",
+     "conditions": [
+      {
+       "field": "episode_rating",
+       "op": "gte",
+       "value": 8
+      }
+     ],
+     "font_size": 68,
+     "font_color": "#7EE2A8",
+     "back_color": "#0E1117D9",
+     "back_radius": 56,
+     "back_padding": 34,
+     "back_height": 112,
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60,
+     "addon_position": "left",
+     "addon_offset": 14,
+     "addon_scale": 0.5,
+     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Rating (6.5 to 8)",
+     "text": "{episode_rating#}",
+     "conditions": [
+      {
+       "field": "episode_rating",
+       "op": "gte",
+       "value": 6.5
+      },
+      {
+       "field": "episode_rating",
+       "op": "lt",
+       "value": 8
+      }
+     ],
+     "font_size": 68,
+     "font_color": "#FFD666",
+     "back_color": "#0E1117D9",
+     "back_radius": 56,
+     "back_padding": 34,
+     "back_height": 112,
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60,
+     "addon_position": "left",
+     "addon_offset": 14,
+     "addon_scale": 0.5,
+     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Rating (under 6.5)",
+     "text": "{episode_rating#}",
+     "conditions": [
+      {
+       "field": "episode_rating",
+       "op": "lt",
+       "value": 6.5
+      }
+     ],
+     "font_size": 68,
+     "font_color": "#FF8A7A",
+     "back_color": "#0E1117D9",
+     "back_radius": 56,
+     "back_padding": 34,
+     "back_height": 112,
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60,
+     "addon_position": "left",
+     "addon_offset": 14,
+     "addon_scale": 0.5,
+     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
+    }
+   ]
+  }
+ ]
+}

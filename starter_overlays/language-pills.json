@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-language-pills",
+   "group": "informative",
+   "shape": "card",
+   "preview": "previews/overlays/starter-language-pills.jpg",
+   "name": "Language pills",
+   "description": "Title cards: the audio language and subtitle languages in the bottom right corner.",
+   "notes": "Simposter's own design. Languages come from the episode's file on your media server.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.15",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Audio language",
+     "text": "AUDIO {audio_language_text}",
+     "conditions": [
+      {
+       "field": "audio_language",
+       "op": "exists"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#FFFFFF",
+     "back_color": "#0E1117D9",
+     "back_radius": 22,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "languages",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "bottom",
+       "horizontal_offset": 24,
+       "vertical_offset": 64
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "bottom",
+       "horizontal_offset": 24,
+       "vertical_offset": 196
+      }
+     ],
+     "weight": 20,
+     "horizontal_align": "right",
+     "vertical_align": "bottom",
+     "horizontal_offset": 24,
+     "vertical_offset": 64
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Subtitles",
+     "text": "SUBS {subtitles}",
+     "conditions": [
+      {
+       "field": "subtitle_language",
+       "op": "exists"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#F6D36B",
+     "back_color": "#0E1117D9",
+     "back_radius": 22,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "languages",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "bottom",
+       "horizontal_offset": 24,
+       "vertical_offset": 64
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "bottom",
+       "horizontal_offset": 24,
+       "vertical_offset": 196
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "right",
+     "vertical_align": "bottom",
+     "horizontal_offset": 24,
+     "vertical_offset": 64
+    }
+   ]
+  }
+ ]
+}

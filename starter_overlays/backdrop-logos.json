@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-backdrop-logos",
+   "group": "network",
+   "shape": "thumb",
+   "preview": "previews/overlays/starter-backdrop-logos.jpg",
+   "name": "Backdrop logos",
+   "description": "Thumb art: where the title streams and, for shows, its TV network, in the bottom left.",
+   "notes": "Simposter's own design. Logos come from simposter-assets; the service is TMDb's first one in your country.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.15",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "custom_image",
+     "placement": "kometa",
+     "name": "Streaming & network",
+     "image_source": "streaming_network_logos",
+     "streaming_region": "US",
+     "logo_width": 400,
+     "logo_height": 124,
+     "logo_gap": 110,
+     "logo_shadow": true,
+     "scale": 1,
+     "horizontal_align": "left",
+     "vertical_align": "bottom",
+     "horizontal_offset": 24,
+     "vertical_offset": 80
+    }
+   ]
+  }
+ ]
+}

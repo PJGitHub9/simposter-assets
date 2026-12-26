@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-episode-flags",
+   "group": "informative",
+   "shape": "card",
+   "preview": "previews/overlays/starter-episode-flags.jpg",
+   "name": "Premiere and finale flags",
+   "description": "Title cards: NEW EPISODE for a week after it airs, and a flag for premieres and finales, in the top left.",
+   "notes": "Simposter's own design. Air dates and finales come from TMDb.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.15",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "New episode",
+     "text": "NEW EPISODE",
+     "conditions": [
+      {
+       "field": "days_since_air",
+       "op": "gte",
+       "value": 0
+      },
+      {
+       "field": "days_since_air",
+       "op": "lte",
+       "value": 7
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#FFFFFF",
+     "back_color": "#1FA38AF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 20,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Series premiere",
+     "text": "SERIES PREMIERE",
+     "conditions": [
+      {
+       "field": "episode_flag",
+       "op": "eq",
+       "value": "Series premiere"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#FFFFFF",
+     "back_color": "#2F6FEDF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Season premiere",
+     "text": "SEASON PREMIERE",
+     "conditions": [
+      {
+       "field": "episode_flag",
+       "op": "eq",
+       "value": "Season premiere"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#FFFFFF",
+     "back_color": "#2F6FEDF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Mid-season finale",
+     "text": "MID-SEASON FINALE",
+     "conditions": [
+      {
+       "field": "episode_flag",
+       "op": "eq",
+       "value": "Mid-season finale"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#1A1406",
+     "back_color": "#E0B84AF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Season finale",
+     "text": "SEASON FINALE",
+     "conditions": [
+      {
+       "field": "episode_flag",
+       "op": "eq",
+       "value": "Season finale"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#1A1406",
+     "back_color": "#E0B84AF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Series finale",
+     "text": "SERIES FINALE",
+     "conditions": [
+      {
+       "field": "episode_flag",
+       "op": "eq",
+       "value": "Series finale"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#FFFFFF",
+     "back_color": "#C8341FF2",
+     "back_radius": 10,
+     "back_padding": 30,
+     "back_height": 96,
+     "queue": "flags",
+     "queue_positions": [
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 60
+      },
+      {
+       "horizontal_align": "left",
+       "vertical_align": "top",
+       "horizontal_offset": 24,
+       "vertical_offset": 192
+      }
+     ],
+     "weight": 10,
+     "horizontal_align": "left",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 60
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-watched-tick",
+   "group": "informative",
+   "shape": "card",
+   "preview": "previews/overlays/starter-watched-tick.jpg",
+   "name": "Watched tick",
+   "description": "Title cards: a green tick on episodes that the person you pick has watched.",
+   "notes": "After adding it, pick the person in the layer's Watched by rule.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.15",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Watched",
+     "text": "WATCHED",
+     "conditions": [
+      {
+       "field": "watched_by",
+       "op": "eq",
+       "value": "Pick a person"
+      }
+     ],
+     "font_size": 56,
+     "font_color": "#7EE2A8",
+     "back_color": "#0E1117D9",
+     "back_radius": 48,
+     "back_padding": 30,
+     "back_height": 96,
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 24,
+     "vertical_offset": 210,
+     "addon_position": "left",
+     "addon_offset": 12,
+     "addon_scale": 0.5,
+     "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/watched.png"
+    }
+   ]
+  }
+ ]
+}

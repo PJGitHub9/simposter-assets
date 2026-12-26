@@ -12,6 +12,12 @@
   "awards-season-golden-globes.json",
   "awards-season-emmys.json",
   "streaming-network-logos.json",
-  "spoiler-blur.json"
+  "spoiler-blur.json",
+  "episode-info-strip.json",
+  "language-pills.json",
+  "episode-rating.json",
+  "episode-flags.json",
+  "watched-tick.json",
+  "backdrop-logos.json"
  ]
 }
