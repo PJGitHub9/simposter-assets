@@ -18,6 +18,9 @@
   "episode-rating.json",
   "episode-flags.json",
   "watched-tick.json",
-  "backdrop-logos.json"
+  "backdrop-logos.json",
+  "leaving-soon-banner.json",
+  "show-status-ribbon.json",
+  "quality-corner.json"
  ]
 }

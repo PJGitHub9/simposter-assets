@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-leaving-soon-banner",
+   "group": "third_party",
+   "preview": "previews/overlays/starter-leaving-soon-banner.jpg",
+   "name": "Leaving soon banner",
+   "description": "A red bar along the bottom: LEAVING IN 3 DAYS, then TOMORROW and TODAY, for titles Maintainerr will remove.",
+   "notes": "Needs Maintainerr (Settings > Ratings & Lists).",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.0",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Leaving in N days",
+     "text": "LEAVING IN {leaving_days} DAYS",
+     "conditions": [
+      {
+       "field": "days_until_removal",
+       "op": "gte",
+       "value": 2
+      }
+     ],
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 84,
+     "back_color": "#C8341FF2",
+     "font_size": 40,
+     "font_color": "#FFFFFF"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Leaving tomorrow",
+     "text": "LEAVING TOMORROW",
+     "conditions": [
+      {
+       "field": "days_until_removal",
+       "op": "eq",
+       "value": 1
+      }
+     ],
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 84,
+     "back_color": "#C8341FF2",
+     "font_size": 40,
+     "font_color": "#FFFFFF"
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Leaving today",
+     "text": "LEAVING TODAY",
+     "conditions": [
+      {
+       "field": "days_until_removal",
+       "op": "lte",
+       "value": 0
+      }
+     ],
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 84,
+     "back_color": "#C8341FF2",
+     "font_size": 40,
+     "font_color": "#FFFFFF"
+    }
+   ]
+  }
+ ]
+}

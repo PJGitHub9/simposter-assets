@@ -1,0 +1,211 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-show-status-ribbon",
+   "group": "informative",
+   "preview": "previews/overlays/starter-show-status-ribbon.jpg",
+   "name": "Show status ribbon",
+   "description": "Show posters: a band across the top with New episode Friday, Returning Jan 12, Ended or Canceled.",
+   "notes": "Simposter's own design. Status and air dates come from TMDb.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.17",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "New episode soon",
+     "text": "New episode {next_air}",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "continuing"
+      },
+      {
+       "field": "days_to_next_air",
+       "op": "lte",
+       "value": 6
+      }
+     ],
+     "back_color": "#E0B84AF2",
+     "font_color": "#1A1406",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Returning on a date",
+     "text": "Returning {next_air}",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "continuing"
+      },
+      {
+       "field": "days_to_next_air",
+       "op": "gte",
+       "value": 7
+      }
+     ],
+     "back_color": "#1FA38AF2",
+     "font_color": "#FFFFFF",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Returning",
+     "text": "Returning series",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "continuing"
+      },
+      {
+       "field": "days_to_next_air",
+       "op": "not_exists"
+      }
+     ],
+     "back_color": "#1FA38AF2",
+     "font_color": "#FFFFFF",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Ended",
+     "text": "Ended",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "ended"
+      }
+     ],
+     "back_color": "#3A3F4BF2",
+     "font_color": "#E6E8EE",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Canceled",
+     "text": "Canceled",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "canceled"
+      }
+     ],
+     "back_color": "#8E2A1FF2",
+     "font_color": "#FFFFFF",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Coming soon",
+     "text": "Coming soon",
+     "conditions": [
+      {
+       "field": "poster_level",
+       "op": "eq",
+       "value": "series"
+      },
+      {
+       "field": "show_status",
+       "op": "eq",
+       "value": "upcoming"
+      }
+     ],
+     "back_color": "#2F6FEDF2",
+     "font_color": "#FFFFFF",
+     "horizontal_align": "center",
+     "vertical_align": "top",
+     "horizontal_offset": 0,
+     "vertical_offset": 0,
+     "back_width": 1000,
+     "back_height": 78,
+     "font_size": 38
+    }
+   ]
+  }
+ ]
+}

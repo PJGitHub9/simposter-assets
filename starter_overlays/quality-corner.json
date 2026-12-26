@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "overlays": [
+  {
+   "id": "starter-quality-corner",
+   "group": "informative",
+   "preview": "previews/overlays/starter-quality-corner.jpg",
+   "name": "Quality corner",
+   "description": "Top right: 4K, the HDR format (Dolby Vision, HDR10+, HDR10, HLG) and Atmos, stacked with no gaps.",
+   "notes": "Simposter's own design. Values come from your media server, else the file name.",
+   "credit": {
+    "author": "Simposter",
+    "url": "https://pjgithub9.github.io/Simposter/"
+   },
+   "min_version": "v2.1.1-beta.17",
+   "conditions": [],
+   "fonts": [],
+   "streaming_region": "US",
+   "elements": [
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "4K",
+     "text": "4K",
+     "conditions": [
+      {
+       "field": "resolution",
+       "op": "eq",
+       "value": "4k"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#F6D36B",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 30
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Dolby Vision",
+     "text": "DOLBY VISION",
+     "conditions": [
+      {
+       "field": "hdr",
+       "op": "eq",
+       "value": "dolby_vision"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#FFFFFF",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 20
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "HDR10+",
+     "text": "HDR10+",
+     "conditions": [
+      {
+       "field": "hdr",
+       "op": "eq",
+       "value": "hdr10plus"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#FFFFFF",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 20
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "HDR10",
+     "text": "HDR10",
+     "conditions": [
+      {
+       "field": "hdr",
+       "op": "eq",
+       "value": "hdr10"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#FFFFFF",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 20
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "HLG",
+     "text": "HLG",
+     "conditions": [
+      {
+       "field": "hdr",
+       "op": "eq",
+       "value": "hlg"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#FFFFFF",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 20
+    },
+    {
+     "type": "text_label",
+     "placement": "kometa",
+     "font_family": "Liberation Sans",
+     "font_weight": "700",
+     "name": "Atmos",
+     "text": "ATMOS",
+     "conditions": [
+      {
+       "field": "atmos",
+       "op": "eq",
+       "value": "yes"
+      }
+     ],
+     "font_size": 38,
+     "back_height": 72,
+     "back_padding": 22,
+     "back_radius": 10,
+     "back_color": "#0B0B10E6",
+     "back_line_color": "#FFFFFF40",
+     "back_line_width": 2,
+     "font_color": "#8FC8FF",
+     "queue": "quality",
+     "queue_positions": [
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 30
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 118
+      },
+      {
+       "horizontal_align": "right",
+       "vertical_align": "top",
+       "horizontal_offset": 30,
+       "vertical_offset": 206
+      }
+     ],
+     "horizontal_align": "right",
+     "vertical_align": "top",
+     "horizontal_offset": 30,
+     "vertical_offset": 30,
+     "weight": 10
+    }
+   ]
+  }
+ ]
+}
