@@ -1,8 +1,9 @@
 *.lnk
 *.ini
 
-# Local secrets and reports
+# Local settings, secrets and reports
 .env
+.claude/settings.local.json
 tmdb_confidence_report.csv
 
 # Python
@@ -11,3 +12,11 @@ __pycache__/
 /check_missing.py
 check_missing.py
 fix_placeholder_urls.py
+
+# Logo sync scratch files (check_missing.yml)
+lynxstrike-source/
+added_files.txt
+updated_files.txt
+placeholder_files.txt
+new_files_for_tmdb.txt
+release_notes.md

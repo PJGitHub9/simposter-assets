@@ -1,0 +1,25 @@
+name: Problem with a starter overlay
+description: A starter overlay, preset or font from this repository looks wrong or won't add.
+labels: ["starter overlays"]
+body:
+  - type: input
+    id: starter
+    attributes:
+      label: Which one
+      description: Its name as Simposter's Starter overlays window shows it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Simposter version
+      description: Shown next to the Simposter name at the top of the page, like v2.1.5.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you expected and what you see instead. A screenshot helps.
+    validations:
+      required: true

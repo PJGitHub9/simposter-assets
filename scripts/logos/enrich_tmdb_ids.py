@@ -1,5 +1,6 @@
 """
 Enriches logos.json with TMDB production company IDs.
+Run from the repository root: python3 scripts/logos/enrich_tmdb_ids.py
 
 Modes:
   Local backfill (default):

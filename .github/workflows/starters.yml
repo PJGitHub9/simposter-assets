@@ -1,13 +1,13 @@
 name: Starter overlays
 
-# Checks every pull request that adds or changes a starter overlay, and keeps
-# starter_overlays/index.json listing every starter once one is merged.
+# Checks every pull request (the starters, and that a submission only changes
+# its author's own folder), and keeps starter_overlays/index.json listing every
+# starter once one is merged.
 on:
   pull_request:
-    paths: ["starter_overlays/**", "previews/overlays/**", "scripts/check_starters.py"]
   push:
     branches: [main]
-    paths: ["starter_overlays/**", "previews/overlays/**"]
+    paths: ["starter_overlays/**", "previews/overlays/**", "scripts/check_starters.py"]
   workflow_dispatch:
 
 permissions:
@@ -18,13 +18,34 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      # The check comes from main, never from the pull request, so a pull
+      # request can't change the rules it's checked by.
+      - name: Check script from main
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          sparse-checkout: scripts
+      - name: The pull request's files
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install --quiet Pillow
+      - name: List the files it changes
+        working-directory: pr
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: git diff --name-only "$BASE_SHA"...HEAD > "$RUNNER_TEMP/changed.txt"
       - name: Check the starter overlays
-        run: python scripts/check_starters.py
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: CHANGED_FILES="$RUNNER_TEMP/changed.txt" python base/scripts/check_starters.py --root pr
 
   index:
     if: github.event_name != 'pull_request'

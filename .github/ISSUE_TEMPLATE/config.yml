@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Simposter bugs and ideas
+    url: https://github.com/PJGitHub9/Simposter/issues
+    about: Problems with Simposter itself go to the Simposter repository.
+  - name: How to share an overlay
+    url: https://github.com/PJGitHub9/simposter-assets/blob/main/CONTRIBUTING.md
+    about: Submit an overlay from Simposter's Overlays page (… → Submit to simposter-assets).

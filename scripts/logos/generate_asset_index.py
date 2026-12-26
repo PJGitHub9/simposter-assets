@@ -1,5 +1,7 @@
 """
-Scans folders listed in asset-list.txt and creates/updates per-folder JSON indexes.
+Run from the repository root: python3 scripts/logos/generate_asset_index.py
+
+Scans folders listed in scripts/logos/asset-list.txt and creates/updates per-folder JSON indexes.
 
 Each folder gets its own <folder>.json file, e.g. logos -> logos.json.
 
@@ -44,7 +46,8 @@ REPO = "PJGitHub9/simposter-assets"
 BRANCH = "main"
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
 
-ASSET_LIST = "asset-list.txt"
+# Run from the repository root (the indexes are written there, e.g. logos.json).
+ASSET_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "asset-list.txt")
 
 # --- Load folder list ---
 folders = []

@@ -99,7 +99,7 @@ jobs:
           EOF
 
       - name: Update asset index
-        run: python3 generate_asset_index.py --updated updated_files.txt --placeholders placeholder_files.txt
+        run: python3 scripts/logos/generate_asset_index.py --updated updated_files.txt --placeholders placeholder_files.txt
 
       - name: Enrich new logos with TMDB IDs
         env:
@@ -109,7 +109,7 @@ jobs:
           cat added_files.txt placeholder_files.txt | grep -v '^$' > new_files_for_tmdb.txt || true
           COUNT=$(wc -l < new_files_for_tmdb.txt | tr -d ' ')
           if [ "$COUNT" -gt "0" ]; then
-            python3 enrich_tmdb_ids.py --files new_files_for_tmdb.txt
+            python3 scripts/logos/enrich_tmdb_ids.py --files new_files_for_tmdb.txt
           else
             echo "No new logos — skipping TMDB enrichment."
           fi
