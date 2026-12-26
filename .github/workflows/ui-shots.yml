@@ -32,10 +32,13 @@ jobs:
           python scripts/docs-screenshots/run_demo.py > /tmp/demo.log 2>&1 &
           for i in $(seq 1 60); do curl -sf http://localhost:8003/api/health >/dev/null 2>&1 && break; curl -sf http://localhost:8003/ >/dev/null 2>&1 && break; sleep 2; done
           python scripts/docs-screenshots/seed.py || true
-          python ../shots.py
+          python ../shots.py before
+          git apply ../ui.patch && (cd frontend && npx vite build)
+          sleep 3
+          python ../shots.py after
       - name: Save shots
         run: |
-          mkdir -p shots && cp app/shot-*.png shots/ || true
+          rm -rf shots && mkdir -p shots && cp app/shot-*.png shots/ || true
           tail -50 /tmp/demo.log || true
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
