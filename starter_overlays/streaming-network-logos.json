@@ -6,7 +6,7 @@
    "group": "network",
    "preview": "previews/overlays/starter-streaming-network-logos.jpg",
    "name": "Streaming & network logos",
-   "description": "Where the title streams and, for shows, its TV network, as two logos side by side at the bottom center (streaming on the left, network on the right). A Netflix original shows its logo once; a title with neither shows nothing.",
+   "description": "Bottom center: where the title streams and, for shows, its TV network, side by side. Nothing shows when there's no logo.",
    "notes": "Simposter's own design. The service is TMDb's first one in your country.",
    "credit": {
     "author": "Simposter",

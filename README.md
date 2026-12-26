@@ -43,6 +43,8 @@ The three **Awards season** starters (`awards-season-oscars.json`, `awards-seaso
 
 `streaming-network-logos.json` (Simposter v2.1.1-beta.8 or newer) shows where the title streams and its TV network as two logos side by side at the bottom center, from this repo's `logos/` folder.
 
+Anyone can submit a starter overlay: see [CONTRIBUTING.md](CONTRIBUTING.md). In Simposter it's **Submit to simposter-assets** in an overlay's … menu.
+
 Each starter names its group in the Starter overlays window with `"group"`: `ratings`, `informative`, `awards`, `network` (networks and streaming), `spoilers` or `third_party` (needs another app, like Maintainerr).
 
 Title card and thumb art starters set `"shape": "card"` or `"thumb"` (posters leave it out), and need Simposter v2.1.1-beta.15 for the episode values (`episode_rating`, `days_since_air`, `episode_flag`). Their icons are in `starter_overlays/images/episode/`.

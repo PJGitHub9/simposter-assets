@@ -1,0 +1,47 @@
+name: Starter overlays
+
+# Checks every pull request that adds or changes a starter overlay, and keeps
+# starter_overlays/index.json listing every starter once one is merged.
+on:
+  pull_request:
+    paths: ["starter_overlays/**", "previews/overlays/**", "scripts/check_starters.py"]
+  push:
+    branches: [main]
+    paths: ["starter_overlays/**", "previews/overlays/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet Pillow
+      - name: Check the starter overlays
+        run: python scripts/check_starters.py
+
+  index:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet Pillow
+      - name: Check and rewrite index.json
+        run: python scripts/check_starters.py --index
+      - name: Commit index.json if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add starter_overlays/index.json
+          git diff --cached --quiet || (git commit -m "Update starter overlay index" && git push)
