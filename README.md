@@ -47,7 +47,7 @@ Anyone can submit a starter overlay: see [CONTRIBUTING.md](CONTRIBUTING.md). In 
 
 Each starter names its group in the Starter overlays window with `"group"`: `ratings`, `informative`, `awards`, `network` (networks and streaming), `spoilers` or `third_party` (needs another app, like Maintainerr).
 
-Title card and thumb art starters set `"shape": "card"` or `"thumb"` (posters leave it out), and need Simposter v2.1.1 for the episode values (`episode_rating`, `days_since_air`, `episode_flag`). Their icons are in `starter_overlays/images/episode/`.
+Title card and thumb art starters set `"shape": "card"` or `"thumb"` (posters leave it out), and need Simposter v2.1.1 for the episode values (`episode_rating`, `days_since_air`, `episode_flag`). Their icons are in `starter_overlays/images/episode/`. `episode-flags.json` needs Simposter v2.1.2: its flags sit in a stack (`queue_stack`: a corner, a direction and a gap), so NEW EPISODE comes first and a premiere or finale flag follows it, or takes its place when the episode isn't new.
 
 ## Awards data
 
