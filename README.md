@@ -41,13 +41,13 @@ Simposter's own starters (`critic-stamp.json`, `spec-strip.json`, `award-banner.
 
 The three **Awards season** starters (`awards-season-oscars.json`, `awards-season-golden-globes.json`, `awards-season-emmys.json`) need Simposter v2.1.1. They show "Up for 13 Oscars" in the 60 days before a ceremony, then how many the title won (gold, "6 Oscars") and didn't win (silver, "7 nominated"). Their icons are Simposter's own drawings, a colour and symbol per award (Oscars: a clapperboard on black, Golden Globes: a globe on deep blue, Emmys: a TV on purple), in `starter_overlays/images/awards/`.
 
-`streaming-network-logos.json` (Simposter v2.1.1-beta.8 or newer) shows where the title streams and its TV network as two logos side by side at the bottom center, from this repo's `logos/` folder.
+`streaming-network-logos.json` (Simposter v2.1.1 or newer) shows where the title streams and its TV network as two logos side by side at the bottom center, from this repo's `logos/` folder.
 
 Anyone can submit a starter overlay: see [CONTRIBUTING.md](CONTRIBUTING.md). In Simposter it's **Submit to simposter-assets** in an overlay's … menu.
 
 Each starter names its group in the Starter overlays window with `"group"`: `ratings`, `informative`, `awards`, `network` (networks and streaming), `spoilers` or `third_party` (needs another app, like Maintainerr).
 
-Title card and thumb art starters set `"shape": "card"` or `"thumb"` (posters leave it out), and need Simposter v2.1.1-beta.15 for the episode values (`episode_rating`, `days_since_air`, `episode_flag`). Their icons are in `starter_overlays/images/episode/`.
+Title card and thumb art starters set `"shape": "card"` or `"thumb"` (posters leave it out), and need Simposter v2.1.1 for the episode values (`episode_rating`, `days_since_air`, `episode_flag`). Their icons are in `starter_overlays/images/episode/`.
 
 ## Awards data
 
