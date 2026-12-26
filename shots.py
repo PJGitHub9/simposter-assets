@@ -12,7 +12,7 @@ if tag == "before":
             print(st["id"], e)
 with sync_playwright() as p:
     b = p.chromium.launch()
-    for w, h in ((1440, 900), (2000, 1100)):
+    for w, h in ((1440, 900), (2560, 1330), (2000, 1100)):
         ctx = b.new_context(viewport={"width": w, "height": h}, color_scheme="dark", device_scale_factor=1)
         pg = ctx.new_page()
         pg.goto(BASE + "/overlays", wait_until="networkidle")
@@ -25,6 +25,13 @@ with sync_playwright() as p:
         pg.wait_for_selector(".so-card", timeout=20000)
         pg.wait_for_timeout(5000)
         pg.screenshot(path=f"shot-{tag}-starters-{w}.png")
+        if tag == "after" and w == 2000:
+            pg.locator(".so-tab", has_text="Title cards").click()
+            pg.wait_for_timeout(2500)
+            pg.screenshot(path="shot-after-starters-cards.png")
+            pg.locator(".so-tab", has_text="Thumb art").click()
+            pg.wait_for_timeout(1500)
+            pg.screenshot(path="shot-after-starters-thumb.png")
         ctx.close()
     ctx2 = b.new_context(viewport={"width": 390, "height": 844}, color_scheme="dark", device_scale_factor=2)
     m = ctx2.new_page()
