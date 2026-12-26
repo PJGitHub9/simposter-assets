@@ -34,7 +34,12 @@ jobs:
           python scripts/docs-screenshots/seed.py || true
           python ../shots.py before
           git apply ../ui.patch && (cd frontend && npx vite build)
+          pkill -f run_demo.py || true
           sleep 3
+          python scripts/docs-screenshots/run_demo.py > /tmp/demo2.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://localhost:8003/ >/dev/null 2>&1 && break; sleep 2; done
+          sleep 5
+          python scripts/docs-screenshots/seed.py || true
           python ../shots.py after
       - name: Save shots
         run: |

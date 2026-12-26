@@ -2,7 +2,7 @@ import sys, json, urllib.request
 from playwright.sync_api import sync_playwright
 BASE = "http://localhost:8003"
 tag = sys.argv[1]
-if tag == "before":
+if True:
     data = json.load(urllib.request.urlopen(f"{BASE}/api/overlay-starters", timeout=120))
     for st in [x for x in data.get("starters", []) if not x.get("needs_version")][:9]:
         try:
