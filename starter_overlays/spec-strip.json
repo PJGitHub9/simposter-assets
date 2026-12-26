@@ -7,7 +7,7 @@
    "preview": "previews/overlays/starter-spec-strip.jpg",
    "name": "Spec strip",
    "description": "A slim black strip along the bottom edge with a gold rule: resolution, audio format, channels, runtime and aspect ratio, each in its own slot.",
-   "notes": "Simposter's own design, made only of text layers (no images). Resolution, audio and channels come from the media file; runtime and aspect ratio from your media server. A slot with no value stays empty. Delete a slot's layers to drop it.",
+   "notes": "Simposter's own design. Values come from your media server.",
    "credit": {
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"

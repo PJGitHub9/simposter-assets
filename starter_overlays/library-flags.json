@@ -6,8 +6,8 @@
    "group": "informative",
    "preview": "previews/overlays/starter-library-flags.jpg",
    "name": "Library flags",
-   "description": "Small flags on the left edge: NEW for the first two weeks in your library, STAY FOR THE CREDITS when there's a scene during or after them, and LEAVING with Maintainerr's date. They stack without gaps.",
-   "notes": "Simposter's own design, made only of text layers (no images). NEW uses the date the title was added; STAY FOR THE CREDITS needs a post-credits value; LEAVING needs a Maintainerr instance (Settings > Ratings & Lists). Delete the flags you don't want; the others move up.",
+   "description": "Flags down the top left: NEW for two weeks, STAY FOR THE CREDITS, and LEAVING with Maintainerr's date. They stack without gaps.",
+   "notes": "Simposter's own design. LEAVING needs Maintainerr (Settings > Ratings & Lists).",
    "credit": {
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"
@@ -21,31 +21,31 @@
      "font_weight": "700",
      "name": "New",
      "text": "NEW",
-     "font_size": 28,
+     "font_size": 34,
      "font_color": "#FFFFFF",
      "back_color": "#1FA38AF2",
-     "back_padding": 20,
-     "back_height": 54,
-     "back_radius": 4,
+     "back_padding": 24,
+     "back_height": 62,
+     "back_radius": 8,
      "queue": "flags",
      "queue_positions": [
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 44
+       "horizontal_offset": 30,
+       "vertical_offset": 40
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 110
+       "horizontal_offset": 30,
+       "vertical_offset": 118
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 176
+       "horizontal_offset": 30,
+       "vertical_offset": 196
       }
      ],
      "weight": 30,
@@ -58,8 +58,8 @@
      ],
      "horizontal_align": "left",
      "vertical_align": "top",
-     "horizontal_offset": 0,
-     "vertical_offset": 44
+     "horizontal_offset": 30,
+     "vertical_offset": 40
     },
     {
      "type": "text_label",
@@ -68,31 +68,31 @@
      "font_weight": "700",
      "name": "Post-credits",
      "text": "STAY FOR THE CREDITS",
-     "font_size": 28,
+     "font_size": 34,
      "font_color": "#F6D36B",
      "back_color": "#2C2C34F2",
-     "back_padding": 20,
-     "back_height": 54,
-     "back_radius": 4,
+     "back_padding": 24,
+     "back_height": 62,
+     "back_radius": 8,
      "queue": "flags",
      "queue_positions": [
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 44
+       "horizontal_offset": 30,
+       "vertical_offset": 40
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 110
+       "horizontal_offset": 30,
+       "vertical_offset": 118
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 176
+       "horizontal_offset": 30,
+       "vertical_offset": 196
       }
      ],
      "weight": 20,
@@ -109,8 +109,8 @@
      ],
      "horizontal_align": "left",
      "vertical_align": "top",
-     "horizontal_offset": 0,
-     "vertical_offset": 44
+     "horizontal_offset": 30,
+     "vertical_offset": 40
     },
     {
      "type": "text_label",
@@ -119,31 +119,31 @@
      "font_weight": "700",
      "name": "Leaving",
      "text": "LEAVING {leaving}",
-     "font_size": 28,
+     "font_size": 34,
      "font_color": "#FFFFFF",
      "back_color": "#C8341FF2",
-     "back_padding": 20,
-     "back_height": 54,
-     "back_radius": 4,
+     "back_padding": 24,
+     "back_height": 62,
+     "back_radius": 8,
      "queue": "flags",
      "queue_positions": [
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 44
+       "horizontal_offset": 30,
+       "vertical_offset": 40
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 110
+       "horizontal_offset": 30,
+       "vertical_offset": 118
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
-       "horizontal_offset": 0,
-       "vertical_offset": 176
+       "horizontal_offset": 30,
+       "vertical_offset": 196
       }
      ],
      "weight": 10,
@@ -155,8 +155,8 @@
      ],
      "horizontal_align": "left",
      "vertical_align": "top",
-     "horizontal_offset": 0,
-     "vertical_offset": 44
+     "horizontal_offset": 30,
+     "vertical_offset": 40
     }
    ],
    "conditions": [],

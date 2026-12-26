@@ -7,7 +7,7 @@
    "preview": "previews/overlays/starter-streaming-network-logos.jpg",
    "name": "Streaming & network logos",
    "description": "Where the title streams and, for shows, its TV network, as two logos side by side at the bottom center (streaming on the left, network on the right). A Netflix original shows its logo once; a title with neither shows nothing.",
-   "notes": "Simposter's own design. The streaming service is TMDb's first subscription service in the layer's country (US to start; change Streaming country in the layer's Look), the network is TMDb's first network for a show. Logos come from simposter-assets' logos folder.",
+   "notes": "Simposter's own design. The service is TMDb's first one in your country.",
    "credit": {
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"

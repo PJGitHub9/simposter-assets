@@ -7,7 +7,7 @@
    "preview": "previews/overlays/starter-award-banner.jpg",
    "name": "Award banner",
    "description": "A gold banner that hangs from the top edge for award winners and nominees (\"Oscar winner\", \"3 Oscars\", \"Emmy nominee\"). Nothing shows for titles without awards.",
-   "notes": "Simposter's own design, made only of text layers (no images). Awards come from MDBList, or a free OMDb key (Settings > Sources).",
+   "notes": "Simposter's own design. Awards come from MDBList, or a free OMDb key (Settings > Sources).",
    "credit": {
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"

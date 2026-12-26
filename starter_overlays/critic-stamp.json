@@ -7,7 +7,7 @@
    "preview": "previews/overlays/starter-critic-stamp.jpg",
    "name": "Critic stamp",
    "description": "A round Rotten Tomatoes stamp in the top-right corner: red when the critics score is fresh, olive when it's rotten, with the audience score in a smaller stamp beside it.",
-   "notes": "Simposter's own design, made only of text layers (no images). Scores come from your media server's Rotten Tomatoes ratings, or MDBList (Settings > Sources). Each stamp only shows when its score is known.",
+   "notes": "Simposter's own design. Scores come from your media server's Rotten Tomatoes ratings, or MDBList.",
    "credit": {
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"
