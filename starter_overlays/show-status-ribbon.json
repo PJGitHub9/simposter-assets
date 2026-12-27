@@ -48,8 +48,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     },
     {
      "type": "text_label",
@@ -82,8 +82,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     },
     {
      "type": "text_label",
@@ -115,8 +115,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     },
     {
      "type": "text_label",
@@ -144,8 +144,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     },
     {
      "type": "text_label",
@@ -173,8 +173,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     },
     {
      "type": "text_label",
@@ -202,8 +202,8 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 106,
-     "font_size": 64
+     "back_height": 90,
+     "font_size": 58
     }
    ]
   }

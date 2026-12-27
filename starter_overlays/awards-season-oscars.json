@@ -24,17 +24,17 @@
      "text": "Up for {oscars_up_for} Oscars",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 64,
+     "font_size": 54,
      "font_color": "#FFFFFF",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
      "back_line_width": 3,
-     "back_radius": 61,
-     "back_padding": 23,
-     "back_height": 125,
+     "back_radius": 38,
+     "back_padding": 18,
+     "back_height": 77,
      "addon_position": "left",
-     "addon_offset": 17,
-     "addon_scale": 0.573,
+     "addon_offset": 14,
+     "addon_scale": 0.354,
      "builtin_image": "awards/oscars-gold.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/oscars-gold.png",
      "queue": "awards",
@@ -61,7 +61,7 @@
       "horizontal_offset": 30,
       "vertical_offset": 30,
       "direction": "up",
-      "gap": 34
+      "gap": 16
      }
     },
     {
@@ -71,17 +71,17 @@
      "text": "{oscars_won} Oscars",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 64,
+     "font_size": 54,
      "font_color": "#FFD666",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
      "back_line_width": 3,
-     "back_radius": 61,
-     "back_padding": 23,
-     "back_height": 125,
+     "back_radius": 38,
+     "back_padding": 18,
+     "back_height": 77,
      "addon_position": "left",
-     "addon_offset": 17,
-     "addon_scale": 0.573,
+     "addon_offset": 14,
+     "addon_scale": 0.354,
      "builtin_image": "awards/oscars-gold.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/oscars-gold.png",
      "queue": "awards",
@@ -103,7 +103,7 @@
       "horizontal_offset": 30,
       "vertical_offset": 30,
       "direction": "up",
-      "gap": 34
+      "gap": 16
      }
     },
     {
@@ -113,17 +113,17 @@
      "text": "{oscars_lost} nominated",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 64,
+     "font_size": 54,
      "font_color": "#E6EAF0",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
      "back_line_width": 3,
-     "back_radius": 61,
-     "back_padding": 23,
-     "back_height": 125,
+     "back_radius": 38,
+     "back_padding": 18,
+     "back_height": 77,
      "addon_position": "left",
-     "addon_offset": 17,
-     "addon_scale": 0.573,
+     "addon_offset": 14,
+     "addon_scale": 0.354,
      "builtin_image": "awards/oscars-silver.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/oscars-silver.png",
      "queue": "awards",
@@ -145,7 +145,7 @@
       "horizontal_offset": 30,
       "vertical_offset": 30,
       "direction": "up",
-      "gap": 34
+      "gap": 16
      }
     }
    ]

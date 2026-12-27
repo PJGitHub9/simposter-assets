@@ -53,14 +53,14 @@
      "horizontal_align": "center",
      "vertical_align": "center",
      "horizontal_offset": 0,
-     "vertical_offset": 150,
+     "vertical_offset": 140,
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 100,
+     "font_size": 92,
      "font_color": "#FFFFFFCC",
      "back_color": "#00000080",
-     "back_radius": 40,
-     "back_padding": 23
+     "back_radius": 37,
+     "back_padding": 21
     }
    ]
   },

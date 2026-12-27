@@ -31,12 +31,12 @@
        "op": "exists"
       }
      ],
-     "font_size": 100,
+     "font_size": 92,
      "font_color": "#FFFFFF",
      "back_color": "#0E1117D9",
-     "back_radius": 30,
-     "back_padding": 34,
-     "back_height": 150,
+     "back_radius": 24,
+     "back_padding": 28,
+     "back_height": 132,
      "queue": "languages",
      "weight": 20,
      "horizontal_align": "right",
@@ -65,12 +65,12 @@
        "op": "exists"
       }
      ],
-     "font_size": 100,
+     "font_size": 92,
      "font_color": "#F6D36B",
      "back_color": "#0E1117D9",
-     "back_radius": 30,
-     "back_padding": 34,
-     "back_height": 150,
+     "back_radius": 24,
+     "back_padding": 28,
+     "back_height": 132,
      "queue": "languages",
      "weight": 10,
      "horizontal_align": "right",

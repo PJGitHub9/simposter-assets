@@ -20,15 +20,16 @@
      "name": "Streaming & network",
      "image_source": "streaming_network_logos",
      "streaming_region": "US",
-     "logo_width": 300,
-     "logo_height": 93,
-     "logo_gap": 84,
+     "logo_width": 260,
+     "logo_height": 105,
+     "logo_gap": 40,
      "logo_shadow": true,
      "scale": 1,
      "horizontal_align": "center",
      "vertical_align": "bottom",
      "horizontal_offset": 0,
-     "vertical_offset": 34
+     "vertical_offset": 34,
+     "logo_fit": "even"
     }
    ],
    "conditions": [],

@@ -21,12 +21,12 @@
      "font_weight": "700",
      "name": "New",
      "text": "NEW",
-     "font_size": 60,
+     "font_size": 54,
      "font_color": "#FFFFFF",
      "back_color": "#1FA38AF2",
-     "back_padding": 31,
-     "back_height": 109,
-     "back_radius": 14,
+     "back_padding": 24,
+     "back_height": 77,
+     "back_radius": 12,
      "queue": "flags",
      "queue_positions": [
       {
@@ -39,13 +39,13 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 178
+       "vertical_offset": 131
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 315
+       "vertical_offset": 222
       }
      ],
      "weight": 30,
@@ -68,12 +68,12 @@
      "font_weight": "700",
      "name": "Post-credits",
      "text": "STAY FOR THE CREDITS",
-     "font_size": 60,
+     "font_size": 54,
      "font_color": "#F6D36B",
      "back_color": "#2C2C34F2",
-     "back_padding": 31,
-     "back_height": 109,
-     "back_radius": 14,
+     "back_padding": 24,
+     "back_height": 77,
+     "back_radius": 12,
      "queue": "flags",
      "queue_positions": [
       {
@@ -86,13 +86,13 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 178
+       "vertical_offset": 131
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 315
+       "vertical_offset": 222
       }
      ],
      "weight": 20,
@@ -119,12 +119,12 @@
      "font_weight": "700",
      "name": "Leaving",
      "text": "LEAVING {leaving}",
-     "font_size": 60,
+     "font_size": 54,
      "font_color": "#FFFFFF",
      "back_color": "#C8341FF2",
-     "back_padding": 31,
-     "back_height": 109,
-     "back_radius": 14,
+     "back_padding": 24,
+     "back_height": 77,
+     "back_radius": 12,
      "queue": "flags",
      "queue_positions": [
       {
@@ -137,13 +137,13 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 178
+       "vertical_offset": 131
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 315
+       "vertical_offset": 222
       }
      ],
      "weight": 10,

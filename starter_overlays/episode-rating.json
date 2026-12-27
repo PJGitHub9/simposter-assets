@@ -32,19 +32,19 @@
        "value": 8
       }
      ],
-     "font_size": 112,
+     "font_size": 96,
      "font_color": "#7EE2A8",
      "back_color": "#0E1117D9",
-     "back_radius": 84,
-     "back_padding": 41,
-     "back_height": 168,
+     "back_radius": 70,
+     "back_padding": 34,
+     "back_height": 140,
      "horizontal_align": "right",
      "vertical_align": "top",
      "horizontal_offset": 24,
      "vertical_offset": 60,
      "addon_position": "left",
-     "addon_offset": 23,
-     "addon_scale": 0.824,
+     "addon_offset": 20,
+     "addon_scale": 0.706,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
     },
     {
@@ -66,19 +66,19 @@
        "value": 8
       }
      ],
-     "font_size": 112,
+     "font_size": 96,
      "font_color": "#FFD666",
      "back_color": "#0E1117D9",
-     "back_radius": 84,
-     "back_padding": 41,
-     "back_height": 168,
+     "back_radius": 70,
+     "back_padding": 34,
+     "back_height": 140,
      "horizontal_align": "right",
      "vertical_align": "top",
      "horizontal_offset": 24,
      "vertical_offset": 60,
      "addon_position": "left",
-     "addon_offset": 23,
-     "addon_scale": 0.824,
+     "addon_offset": 20,
+     "addon_scale": 0.706,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
     },
     {
@@ -95,19 +95,19 @@
        "value": 6.5
       }
      ],
-     "font_size": 112,
+     "font_size": 96,
      "font_color": "#FF8A7A",
      "back_color": "#0E1117D9",
-     "back_radius": 84,
-     "back_padding": 41,
-     "back_height": 168,
+     "back_radius": 70,
+     "back_padding": 34,
+     "back_height": 140,
      "horizontal_align": "right",
      "vertical_align": "top",
      "horizontal_offset": 24,
      "vertical_offset": 60,
      "addon_position": "left",
-     "addon_offset": 23,
-     "addon_scale": 0.824,
+     "addon_offset": 20,
+     "addon_scale": 0.706,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/star.png"
     }
    ]
