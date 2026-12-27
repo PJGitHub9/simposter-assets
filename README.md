@@ -9,7 +9,7 @@ Files that [Simposter](https://github.com/PJGitHub9/Simposter/) downloads while 
 | `presets/` | the default presets imported at first-run setup | [docs/presets.md](docs/presets.md) |
 | `fonts/` | free fonts for poster text, with their licenses | [docs/fonts.md](docs/fonts.md) |
 | `awards/` | Oscars, Golden Globes and Emmys nominations, rebuilt daily | [docs/awards.md](docs/awards.md) |
-| `logos/`, `logos.json` | studio, network and streaming logos read by Simposter v2.1.6 and older (v2.1.7 uses TMDb's) | [docs/logos.md](docs/logos.md) |
+| `logos/`, `logos.json` | studio, network and streaming logos for overlays and badges, CC BY-SA 3.0 US | [docs/logos.md](docs/logos.md) |
 | `scripts/` | the checks and jobs behind the workflows | |
 
 ## Share an overlay
@@ -18,4 +18,4 @@ Made an overlay others would like? In Simposter, open its **…** menu on the Ov
 
 ## Credits
 
-Logos sourced by [lynxstrike](https://github.com/lynxstrike); we are not otherwise affiliated. Fonts are from [Google Fonts](https://github.com/google/fonts) under the SIL Open Font License. Awards data is from [Wikidata](https://www.wikidata.org/) (CC0) and English Wikipedia. Overlays in `user_submitted/` are credited to the people who shared them.
+Logos are from the "Studio Icons - Coloured - Modded" pack by [lynxstrike](https://github.com/lynxstrike/lynxstrike.repo), based on Kodi's studio icons and licensed [CC BY-SA 3.0 US](https://creativecommons.org/licenses/by-sa/3.0/us/) (see [logos/LICENSE.txt](logos/LICENSE.txt)); we are not otherwise affiliated. The logos are their owners' trademarks. Fonts are from [Google Fonts](https://github.com/google/fonts) under the SIL Open Font License. Awards data is from [Wikidata](https://www.wikidata.org/) (CC0) and English Wikipedia. Overlays in `user_submitted/` are credited to the people who shared them.

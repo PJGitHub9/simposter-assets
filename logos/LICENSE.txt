@@ -1,0 +1,11 @@
+The logos in this folder come from lynxstrike's "Studio Icons - Coloured - Modded" pack
+(https://github.com/lynxstrike/lynxstrike.repo, repo/resource.images.studios.coloured),
+a modded version of Kodi's studio icons. That pack's licence file says:
+
+    This work is licensed under the Creative Commons Attribution-Share Alike 3.0 United States License.
+
+    To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/us/ or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.
+
+So you may share and adapt them as long as you credit the pack and share adapted
+versions under the same licence. The logos themselves are trademarks of their owners;
+the licence covers these images, not the right to use the brands.
