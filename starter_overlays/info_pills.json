@@ -6,7 +6,7 @@
    "group": "ratings",
    "preview": "previews/overlays/starter-info-pills.jpg",
    "name": "Ratings & info pills",
-   "description": "Rating pills (IMDb, TMDb, Rotten Tomatoes) in the top left and info pills (awards, runtime, aspect ratio, subtitles) in the top right.",
+   "description": "Rating pills (IMDb, TMDb, Rotten Tomatoes) in the top left, info pills (runtime, aspect ratio, subtitles) in the top right and the award along the bottom.",
    "notes": "Simposter's own icons. Delete the pills you don't want; the others move up.",
    "credit": {
     "author": "Simposter",
@@ -22,15 +22,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "IMDb (high)",
      "text": "IMDb {imdb_rating#}",
      "builtin_image": "info-pack/star-gold.png",
@@ -46,19 +46,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 40,
@@ -74,7 +74,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#5CCB6E",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-gold.png"
     },
     {
@@ -82,15 +82,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "IMDb (mid)",
      "text": "IMDb {imdb_rating#}",
      "builtin_image": "info-pack/star-gold.png",
@@ -106,19 +106,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 40,
@@ -139,7 +139,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#F2C14E",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-gold.png"
     },
     {
@@ -147,15 +147,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "IMDb (low)",
      "text": "IMDb {imdb_rating#}",
      "builtin_image": "info-pack/star-gold.png",
@@ -171,19 +171,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 40,
@@ -199,7 +199,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#EE6A5F",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-gold.png"
     },
     {
@@ -207,15 +207,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "TMDb (high)",
      "text": "TMDb {tmdb_rating%}%",
      "builtin_image": "info-pack/star-teal.png",
@@ -231,19 +231,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 30,
@@ -259,7 +259,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#5CCB6E",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-teal.png"
     },
     {
@@ -267,15 +267,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "TMDb (mid)",
      "text": "TMDb {tmdb_rating%}%",
      "builtin_image": "info-pack/star-teal.png",
@@ -291,19 +291,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 30,
@@ -324,7 +324,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#F2C14E",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-teal.png"
     },
     {
@@ -332,15 +332,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "TMDb (low)",
      "text": "TMDb {tmdb_rating%}%",
      "builtin_image": "info-pack/star-teal.png",
@@ -356,19 +356,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 30,
@@ -384,7 +384,7 @@
      "horizontal_offset": 30,
      "vertical_offset": 30,
      "back_line_color": "#EE6A5F",
-     "back_line_width": 4,
+     "back_line_width": 6,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/star-teal.png"
     },
     {
@@ -392,15 +392,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Rotten Tomatoes (fresh)",
      "text": "{rt_critic}%",
      "builtin_image": "info-pack/tomato-fresh.png",
@@ -416,19 +416,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 20,
@@ -454,15 +454,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Rotten Tomatoes (rotten)",
      "text": "{rt_critic}%",
      "builtin_image": "info-pack/tomato-rotten.png",
@@ -478,19 +478,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 20,
@@ -516,15 +516,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "RT audience (upright)",
      "text": "{rt_audience}%",
      "builtin_image": "info-pack/popcorn-full.png",
@@ -540,19 +540,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 10,
@@ -578,15 +578,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "RT audience (spilled)",
      "text": "{rt_audience}%",
      "builtin_image": "info-pack/popcorn-spilled.png",
@@ -602,19 +602,19 @@
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "left",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       }
      ],
      "weight": 10,
@@ -640,51 +640,18 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Awards",
      "text": "{awards_text}",
      "builtin_image": "info-pack/trophy.png",
-     "queue": "info",
-     "queue_positions": [
-      {
-       "horizontal_align": "right",
-       "vertical_align": "top",
-       "horizontal_offset": 30,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "top",
-       "horizontal_offset": 30,
-       "vertical_offset": 116
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "top",
-       "horizontal_offset": 30,
-       "vertical_offset": 202
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "top",
-       "horizontal_offset": 30,
-       "vertical_offset": 288
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "top",
-       "horizontal_offset": 30,
-       "vertical_offset": 374
-      }
-     ],
      "weight": 50,
      "conditions": [
       {
@@ -692,9 +659,9 @@
        "op": "exists"
       }
      ],
-     "horizontal_align": "right",
-     "vertical_align": "top",
-     "horizontal_offset": 30,
+     "horizontal_align": "center",
+     "vertical_align": "bottom",
+     "horizontal_offset": 0,
      "vertical_offset": 30,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/info-pack/trophy.png"
     },
@@ -703,15 +670,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Runtime",
      "text": "{runtime_text}",
      "builtin_image": "info-pack/clock.png",
@@ -727,25 +694,25 @@
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 374
+       "vertical_offset": 512
       }
      ],
      "weight": 40,
@@ -766,15 +733,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Aspect ratio",
      "text": "{aspect_ratio_text}",
      "builtin_image": "info-pack/aspect.png",
@@ -790,25 +757,25 @@
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 374
+       "vertical_offset": 512
       }
      ],
      "weight": 30,
@@ -829,15 +796,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Subtitles",
      "text": "{subtitles}",
      "builtin_image": "info-pack/subtitles.png",
@@ -853,25 +820,25 @@
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 374
+       "vertical_offset": 512
       }
      ],
      "weight": 20,
@@ -892,15 +859,15 @@
      "placement": "kometa",
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 40,
+     "font_size": 56,
      "font_color": "#FFFFFF",
      "back_color": "#000000B8",
-     "back_radius": 32,
-     "back_padding": 16,
-     "back_height": 70,
+     "back_radius": 45,
+     "back_padding": 19,
+     "back_height": 98,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 17,
+     "addon_scale": 0.7,
      "name": "Post-credits scene",
      "text": "{post_credits_text}",
      "builtin_image": "info-pack/credits.png",
@@ -916,25 +883,25 @@
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 116
+       "vertical_offset": 150
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 202
+       "vertical_offset": 271
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 288
+       "vertical_offset": 391
       },
       {
        "horizontal_align": "right",
        "vertical_align": "top",
        "horizontal_offset": 30,
-       "vertical_offset": 374
+       "vertical_offset": 512
       }
      ],
      "weight": 10,

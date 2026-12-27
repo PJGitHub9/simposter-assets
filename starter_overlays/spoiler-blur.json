@@ -37,7 +37,7 @@
      "horizontal_align": "center",
      "vertical_align": "center",
      "horizontal_offset": 0,
-     "vertical_offset": -40,
+     "vertical_offset": -60,
      "font_family": "Arial",
      "font_weight": "700",
      "font_size": 150,
@@ -53,14 +53,14 @@
      "horizontal_align": "center",
      "vertical_align": "center",
      "horizontal_offset": 0,
-     "vertical_offset": 110,
+     "vertical_offset": 150,
      "font_family": "Arial",
      "font_weight": "700",
-     "font_size": 60,
+     "font_size": 100,
      "font_color": "#FFFFFFCC",
      "back_color": "#00000080",
-     "back_radius": 24,
-     "back_padding": 14
+     "back_radius": 40,
+     "back_padding": 23
     }
    ]
   },

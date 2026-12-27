@@ -32,19 +32,19 @@
        "value": "Pick a person"
       }
      ],
-     "font_size": 56,
+     "font_size": 100,
      "font_color": "#7EE2A8",
      "back_color": "#0E1117D9",
-     "back_radius": 48,
-     "back_padding": 30,
-     "back_height": 96,
+     "back_radius": 75,
+     "back_padding": 36,
+     "back_height": 150,
      "horizontal_align": "right",
      "vertical_align": "top",
      "horizontal_offset": 24,
-     "vertical_offset": 210,
+     "vertical_offset": 264,
      "addon_position": "left",
-     "addon_offset": 12,
-     "addon_scale": 0.5,
+     "addon_offset": 21,
+     "addon_scale": 0.893,
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/episode/watched.png"
     }
    ]

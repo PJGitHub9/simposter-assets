@@ -13,7 +13,7 @@
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"
    },
-   "min_version": "v2.1.1",
+   "min_version": "v2.1.2",
    "conditions": [],
    "fonts": [],
    "streaming_region": "US",
@@ -31,32 +31,26 @@
        "op": "exists"
       }
      ],
-     "font_size": 56,
+     "font_size": 100,
      "font_color": "#FFFFFF",
      "back_color": "#0E1117D9",
-     "back_radius": 22,
-     "back_padding": 30,
-     "back_height": 96,
+     "back_radius": 30,
+     "back_padding": 34,
+     "back_height": 150,
      "queue": "languages",
-     "queue_positions": [
-      {
-       "horizontal_align": "right",
-       "vertical_align": "bottom",
-       "horizontal_offset": 24,
-       "vertical_offset": 64
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "bottom",
-       "horizontal_offset": 24,
-       "vertical_offset": 196
-      }
-     ],
      "weight": 20,
      "horizontal_align": "right",
      "vertical_align": "bottom",
-     "horizontal_offset": 24,
-     "vertical_offset": 64
+     "horizontal_offset": 13,
+     "vertical_offset": 64,
+     "queue_stack": {
+      "horizontal_align": "right",
+      "vertical_align": "bottom",
+      "horizontal_offset": 13,
+      "vertical_offset": 64,
+      "direction": "up",
+      "gap": 30
+     }
     },
     {
      "type": "text_label",
@@ -71,32 +65,26 @@
        "op": "exists"
       }
      ],
-     "font_size": 56,
+     "font_size": 100,
      "font_color": "#F6D36B",
      "back_color": "#0E1117D9",
-     "back_radius": 22,
-     "back_padding": 30,
-     "back_height": 96,
+     "back_radius": 30,
+     "back_padding": 34,
+     "back_height": 150,
      "queue": "languages",
-     "queue_positions": [
-      {
-       "horizontal_align": "right",
-       "vertical_align": "bottom",
-       "horizontal_offset": 24,
-       "vertical_offset": 64
-      },
-      {
-       "horizontal_align": "right",
-       "vertical_align": "bottom",
-       "horizontal_offset": 24,
-       "vertical_offset": 196
-      }
-     ],
      "weight": 10,
      "horizontal_align": "right",
      "vertical_align": "bottom",
-     "horizontal_offset": 24,
-     "vertical_offset": 64
+     "horizontal_offset": 13,
+     "vertical_offset": 64,
+     "queue_stack": {
+      "horizontal_align": "right",
+      "vertical_align": "bottom",
+      "horizontal_offset": 13,
+      "vertical_offset": 64,
+      "direction": "up",
+      "gap": 30
+     }
     }
    ]
   }

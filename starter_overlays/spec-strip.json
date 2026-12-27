@@ -6,7 +6,7 @@
    "group": "informative",
    "preview": "previews/overlays/starter-spec-strip.jpg",
    "name": "Spec strip",
-   "description": "A slim black strip along the bottom edge with a gold rule: resolution, audio format, channels, runtime and aspect ratio, each in its own slot.",
+   "description": "A black strip along the bottom edge with a gold rule: resolution, audio format and channels on the top row, runtime and aspect ratio below.",
    "notes": "Simposter's own design. Values come from your media server.",
    "credit": {
     "author": "Simposter",
@@ -19,7 +19,7 @@
      "placement": "kometa",
      "box_only": true,
      "back_width": 1000,
-     "back_height": 74,
+     "back_height": 200,
      "back_color": "#0A0A0CD9",
      "horizontal_align": "left",
      "vertical_align": "bottom",
@@ -32,12 +32,12 @@
      "placement": "kometa",
      "box_only": true,
      "back_width": 1000,
-     "back_height": 3,
+     "back_height": 4,
      "back_color": "#E0B84ACC",
      "horizontal_align": "left",
      "vertical_align": "bottom",
      "horizontal_offset": 0,
-     "vertical_offset": 74,
+     "vertical_offset": 200,
      "name": "Gold line"
     },
     {
@@ -54,15 +54,15 @@
        "value": "4k"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#E0B84A",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -384,
-     "vertical_offset": 0
+     "horizontal_offset": -333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -78,15 +78,15 @@
        "value": "1080p"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#E0B84A",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -384,
-     "vertical_offset": 0
+     "horizontal_offset": -333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -102,15 +102,15 @@
        "value": "720p"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#E0B84A",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -384,
-     "vertical_offset": 0
+     "horizontal_offset": -333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -126,15 +126,15 @@
        "value": "sd"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#E0B84A",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -384,
-     "vertical_offset": 0
+     "horizontal_offset": -333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -150,15 +150,15 @@
        "value": "truehd"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -174,15 +174,15 @@
        "value": "dts-hd ma"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -198,15 +198,15 @@
        "value": "dts"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -214,7 +214,7 @@
      "font_family": "Liberation Sans",
      "font_weight": "700",
      "name": "Audio Dolby Digital+",
-     "text": "Dolby Digital+",
+     "text": "DD+",
      "conditions": [
       {
        "field": "audio_codec",
@@ -222,15 +222,15 @@
        "value": "eac3"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -238,7 +238,7 @@
      "font_family": "Liberation Sans",
      "font_weight": "700",
      "name": "Audio Dolby Digital",
-     "text": "Dolby Digital",
+     "text": "DD",
      "conditions": [
       {
        "field": "audio_codec",
@@ -246,15 +246,15 @@
        "value": "ac3"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -270,15 +270,15 @@
        "value": "aac"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -294,15 +294,15 @@
        "value": "flac"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": -192,
-     "vertical_offset": 0
+     "horizontal_offset": 0,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -323,15 +323,15 @@
        "value": 99
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 0,
-     "vertical_offset": 0
+     "horizontal_offset": 333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -352,15 +352,15 @@
        "value": 8
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 0,
-     "vertical_offset": 0
+     "horizontal_offset": 333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -381,15 +381,15 @@
        "value": 3
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 0,
-     "vertical_offset": 0
+     "horizontal_offset": 333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -410,15 +410,15 @@
        "value": 2
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 333,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 0,
-     "vertical_offset": 0
+     "horizontal_offset": 333,
+     "vertical_offset": 100
     },
     {
      "type": "text_label",
@@ -433,15 +433,15 @@
        "op": "exists"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 500,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 192,
-     "vertical_offset": 0
+     "horizontal_offset": -250,
+     "vertical_offset": 4
     },
     {
      "type": "text_label",
@@ -456,15 +456,15 @@
        "op": "exists"
       }
      ],
-     "font_size": 30,
+     "font_size": 54,
      "font_color": "#F4F1EA",
      "back_color": "#00000000",
-     "back_width": 190,
-     "back_height": 74,
+     "back_width": 500,
+     "back_height": 96,
      "horizontal_align": "center",
      "vertical_align": "bottom",
-     "horizontal_offset": 384,
-     "vertical_offset": 0
+     "horizontal_offset": 250,
+     "vertical_offset": 4
     }
    ],
    "conditions": [],

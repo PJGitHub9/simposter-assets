@@ -36,9 +36,9 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 84,
+     "back_height": 112,
      "back_color": "#C8341FF2",
-     "font_size": 40,
+     "font_size": 68,
      "font_color": "#FFFFFF"
     },
     {
@@ -60,9 +60,9 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 84,
+     "back_height": 112,
      "back_color": "#C8341FF2",
-     "font_size": 40,
+     "font_size": 68,
      "font_color": "#FFFFFF"
     },
     {
@@ -84,9 +84,9 @@
      "horizontal_offset": 0,
      "vertical_offset": 0,
      "back_width": 1000,
-     "back_height": 84,
+     "back_height": 112,
      "back_color": "#C8341FF2",
-     "font_size": 40,
+     "font_size": 68,
      "font_color": "#FFFFFF"
     }
    ]

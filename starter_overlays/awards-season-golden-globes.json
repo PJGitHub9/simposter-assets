@@ -12,7 +12,7 @@
     "author": "Simposter",
     "url": "https://pjgithub9.github.io/Simposter/"
    },
-   "min_version": "v2.1.1",
+   "min_version": "v2.1.2",
    "streaming_region": "US",
    "conditions": [],
    "fonts": [],
@@ -24,40 +24,20 @@
      "text": "Up for {golden_globes_up_for} Globes",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 38,
+     "font_size": 64,
      "font_color": "#FFFFFF",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
-     "back_line_width": 2,
-     "back_radius": 36,
-     "back_padding": 18,
-     "back_height": 74,
+     "back_line_width": 3,
+     "back_radius": 61,
+     "back_padding": 23,
+     "back_height": 125,
      "addon_position": "left",
-     "addon_offset": 10,
-     "addon_scale": 0.34,
+     "addon_offset": 17,
+     "addon_scale": 0.573,
      "builtin_image": "awards/golden_globes-gold.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/golden_globes-gold.png",
-     "queue": "awards-before",
-     "queue_positions": [
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 30,
-       "vertical_offset": 118
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 310,
-       "vertical_offset": 118
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 590,
-       "vertical_offset": 118
-      }
-     ],
+     "queue": "awards",
      "weight": 25,
      "conditions": [
       {
@@ -74,7 +54,15 @@
      "horizontal_align": "left",
      "vertical_align": "bottom",
      "horizontal_offset": 30,
-     "vertical_offset": 118
+     "vertical_offset": 30,
+     "queue_stack": {
+      "horizontal_align": "left",
+      "vertical_align": "bottom",
+      "horizontal_offset": 30,
+      "vertical_offset": 30,
+      "direction": "up",
+      "gap": 34
+     }
     },
     {
      "type": "text_label",
@@ -83,52 +71,20 @@
      "text": "{golden_globes_won} Globes",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 38,
+     "font_size": 64,
      "font_color": "#FFD666",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
-     "back_line_width": 2,
-     "back_radius": 36,
-     "back_padding": 18,
-     "back_height": 74,
+     "back_line_width": 3,
+     "back_radius": 61,
+     "back_padding": 23,
+     "back_height": 125,
      "addon_position": "left",
-     "addon_offset": 10,
-     "addon_scale": 0.34,
+     "addon_offset": 17,
+     "addon_scale": 0.573,
      "builtin_image": "awards/golden_globes-gold.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/golden_globes-gold.png",
      "queue": "awards",
-     "queue_positions": [
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 30,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 380,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 730,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 1080,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 1430,
-       "vertical_offset": 30
-      }
-     ],
      "weight": 24,
      "conditions": [
       {
@@ -140,7 +96,15 @@
      "horizontal_align": "left",
      "vertical_align": "bottom",
      "horizontal_offset": 30,
-     "vertical_offset": 30
+     "vertical_offset": 30,
+     "queue_stack": {
+      "horizontal_align": "left",
+      "vertical_align": "bottom",
+      "horizontal_offset": 30,
+      "vertical_offset": 30,
+      "direction": "up",
+      "gap": 34
+     }
     },
     {
      "type": "text_label",
@@ -149,52 +113,20 @@
      "text": "{golden_globes_lost} nominated",
      "font_family": "Liberation Sans",
      "font_weight": "700",
-     "font_size": 38,
+     "font_size": 64,
      "font_color": "#E6EAF0",
      "back_color": "#262A36E8",
      "back_line_color": "#FFFFFF26",
-     "back_line_width": 2,
-     "back_radius": 36,
-     "back_padding": 18,
-     "back_height": 74,
+     "back_line_width": 3,
+     "back_radius": 61,
+     "back_padding": 23,
+     "back_height": 125,
      "addon_position": "left",
-     "addon_offset": 10,
-     "addon_scale": 0.34,
+     "addon_offset": 17,
+     "addon_scale": 0.573,
      "builtin_image": "awards/golden_globes-silver.png",
      "url": "https://raw.githubusercontent.com/PJGitHub9/simposter-assets/main/starter_overlays/images/awards/golden_globes-silver.png",
      "queue": "awards",
-     "queue_positions": [
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 30,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 380,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 730,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 1080,
-       "vertical_offset": 30
-      },
-      {
-       "horizontal_align": "left",
-       "vertical_align": "bottom",
-       "horizontal_offset": 1430,
-       "vertical_offset": 30
-      }
-     ],
      "weight": 23,
      "conditions": [
       {
@@ -206,7 +138,15 @@
      "horizontal_align": "left",
      "vertical_align": "bottom",
      "horizontal_offset": 30,
-     "vertical_offset": 30
+     "vertical_offset": 30,
+     "queue_stack": {
+      "horizontal_align": "left",
+      "vertical_align": "bottom",
+      "horizontal_offset": 30,
+      "vertical_offset": 30,
+      "direction": "up",
+      "gap": 34
+     }
     }
    ]
   }
